@@ -1,0 +1,317 @@
+html {
+  box-sizing:border-box;
+}
+body {
+  background-color:#FFFFFF;
+  font-family:sans-serif;
+  box-sizing:border-box;
+}
+#wrapper {
+  margin:auto;
+  width:80%;
+  background-color:#0C5442;
+  min-width:900px;
+  max-width:2050px;
+  box-shadow:4px 4px #133926;
+  background-image:linear-gradient(to bottom,#FFFFFF,#0C5442);
+  border-width:1.5pt;
+  border-color:#003300;
+}
+header {
+  height:175px;
+  text-align:center;
+  padding-top:30px;
+  padding-left:3em;
+  background-color:#00B386;
+  color:#FFFFFF;
+  background-image: url(assets/pasture.png);
+  background-position:right top;
+  background-repeat:no-repeat;
+  background-size:400px 80px;
+}
+nav {
+  padding:1.5em 1.5em 1.5em 1.5em;
+  font-size:120%;
+  font-weight:bold;
+  float:left;
+  width:160px;
+}
+nav a {
+  text-decoration:none;
+  transition:color 3s ease-out;
+}
+nav a:link {
+  color:#00664D;
+}
+nav a:visited {
+  color:#7A7A52;
+}
+nav a:hover {
+  color:#FFFFFF;
+}
+nav ul {
+  list-style-type:none;
+  margin:0;
+  padding-left:0;
+}
+main {
+  padding-top:1px;
+  padding-right:20px;
+  padding-left:30px;
+  padding-bottom:20px;
+  display:block;
+  margin-left:190px;
+  background-color:#FFFFFF;
+}
+h1 {
+  margin-top:0;
+  margin-bottom:0;
+  font-family:serif;
+  font-size:3em;
+  letter-spacing:0.25em;
+}
+h2 {
+  color:#00664D;
+  text-shadow:1px 1px #CCCCCC;
+  font-family:serif;
+}
+h3 {
+  font-family:serif;
+  color:#006646;
+}
+dt {
+  color:#00664D;
+}
+footer {
+  padding:15px 15px 15px 15px;
+  text-align:center;
+  font-style:italic;
+  font-size:75%;
+  margin-left:190px;
+  background-color:#FFFFFF;
+  clear:both;
+}
+.barn {
+  color:#70DBDB;
+  font-weight:bold;
+}
+#homeImage { 
+  background-image: url(assets/sunsetHorse.png);
+  height: 300px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  margin-left:190px;
+ }
+#boardImage { 
+  background-image: url(assets/fenceline.png);
+  height: 300px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  margin-left:190px;
+ }
+#trainingImage { 
+  background-image: url(assets/BayBella.png);
+  height: 300px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  margin-left:190px;
+ }
+ #contact {
+  font-size:90%;
+ }
+ p {
+  margin:0;
+ }
+ ul.a {
+  list-style-image:url(assets/marker.gif);
+ }
+#mobile {
+  display:none;
+}
+#desktop {
+  display:inline;
+}
+table {
+  border:1.5px solid #006600;
+  border-collapse:collapse;
+}
+td {
+  padding:0.5em;
+  border:1px solid #006600;
+}
+tr:nth-of-type(odd) {
+  background-color:#ECF9EC;
+}
+label {
+  float:left;
+  display:block;
+  text-align:right;
+  width:125px;
+  padding-right:2em;
+}
+input {
+  display:block;
+  margin-bottom:20px
+}
+textarea {
+  display:block;
+  margin-bottom:20px
+}
+input[type="submit"] {
+  margin-left: 135px;
+}
+#gallery {
+  position:relative;
+  height:200px
+}
+#gallery ul {
+  list-style-type:none;
+  width:300px;
+}
+#gallery li {
+  display:inline;
+  float:left;
+  padding:10px;
+}
+#gallery img {
+  border:none;
+}
+#gallery a {
+  text-decoration:none;
+  font-style:italic;
+  color:white;
+}
+#gallery span {
+  position:absolute;
+  left:-1000px;
+  opacity:0;
+  transition: opacity 3s ease-in-out;
+}
+#gallery a:hover span {
+  position:absolute;
+  top:15px;
+  left:320px;
+  opacity:1;
+  text-align:center;
+}
+figure {
+  position:absolute;
+  left:280px;
+  opacity:.25;
+}
+@media only screen and (max-width: 37.5em) {
+  #mobile {
+	display: inline;
+  }
+  #desktop {
+	display: none;
+  }
+  #gallery {
+	display:none;
+  }
+  #homeImage {
+	background-image:none;
+	height:0;
+	display:none;
+  }
+  #boardImage {
+	background-image:none;
+	height:0;
+	display:none;
+  }
+  #trainingImage {
+	background-image:none;
+	height:0;
+	display:none;
+  }
+  header, main, nav, footer, figure, figcaption, aside, section, article {
+	display:block;
+  }
+  main {
+	padding-top:0.1em;
+	padding-bottom:0.1em;
+	padding-left:1em;
+	padding-right:1em;
+	font-size:90%;
+	height:auto;
+  }
+  h1 {
+	font-size:2em;
+  }
+  nav {
+	padding:0;
+	margin:0;
+  }
+  nav ul {
+	margin:0;
+  }
+  nav li {
+	margin:0;
+	display:block;
+  }
+  nav a {
+	display:block;
+	margin:0;
+	border:solid 2px #330000;
+  }
+  label {
+	float: none; 
+	text-align:left;
+  }
+  input[type=”submit”] {
+	margin-left:0
+  }
+}
+@media only screen and (max-width: 64em) {
+  body {
+	margin: 0;
+	background-color: #FFFFFF;
+  }
+  header {
+	padding-top:0.5em;
+	padding-bottom:0.5em;
+	padding-left:0;
+	height:auto;
+  }
+  h1 {
+	letter-spacing:0.1em;
+  }
+  main {
+	margin-left:0;
+  }
+  nav {
+	float:none;
+	width:auto;
+	text-align:center;
+	padding:0.5em;
+  }
+  nav li {
+	display:inline;
+	padding-top:0.25em;
+	padding-bottom:0.25em;
+	padding-left:0.75em;
+	padding-right:0.75em;
+  }
+  footer {
+	margin-left:0;
+  }
+  #wrapper {
+	min-width: 0;
+	width: auto;
+	box-shadow: none; 
+	border: none;
+	}
+  #homeImage {
+	margin-left:0;
+	height:200px;
+  }
+  #boardImage {
+	margin-left:0;
+	height:200px;
+  }
+  #trainingImage {
+	margin-left:0;
+	height:200px;
+  }
+}
+
